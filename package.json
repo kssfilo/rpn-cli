@@ -9,7 +9,7 @@
   "@PARTPIPE@_@PARTPIPE@version": "@PARTPIPE@VERSION@PARTPIPE@",
   "dependencies": {
     "getopt": "0.1.0",
-    "mathjs": "6.0.3"
+    "mathjs": "15.2.0"
   },
   "devDependencies": {
     "coffee-jshint": "1.1.1",
